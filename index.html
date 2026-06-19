@@ -4,61 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
-
+    <link rel="stylesheet" href="css/layout.css">
     <title>the-ux-review-blog Assignment-4</title>
 </head>
-
 <body>
-   <div class="navbar">
-
-    <a href="#">
-        <span class="span-out">The UX <span class="span-in">Review</span></span>
-    </a>
-
-    <input type="checkbox" id="menu-toggle">
-
-    <label for="menu-toggle" class="menu-icon">
-        <i class="fa-solid fa-bars"></i>
-    </label>
-
-    <div class="side-menu">
-
-        <div class="side-header">
-            <span>MENU</span>
-
-            <label for="menu-toggle" class="close-icon">
-                <i class="fa-solid fa-xmark"></i>
-            </label>
+    <div class="overlay"></div>
+    <!-- mobile view -->
+    <div class="mobile-menu" id="menu">
+        <div class="menu-heading ">
+            <h3>MENU</h3>
+            <a href="#"><i class="fa-solid fa-xmark"></i></a>
+        </div>
+        <ul>
+            <li>
+                <a href="#home">HOME</a>
+            </li>
+            <li>
+                <a href="#latest-articles">LATEST ARTICLES</a>
+            </li>
+            
+            <li>
+                <a href="#authors">AUTHORS</a>
+            </li>
+            <li>
+                <a href="#community">COMMUNITY</a>
+            </li>
+        </ul>
+        <button class="btn-mob" type="button">
+            <img src="images/icons/play-solid-full.png" alt="icon-play">
+            SUBSCRIBE NOW</button>
         </div>
 
+
+    <div class="navbar">
+        <a href="#">
+            <span class="span-out">The UX <span class="span-in">Review</span></span>
+        </a>
+
+        <div class="nav-menu">
         <ul>
             <li>
                 <a href="#home">HOME</a>
                 <img src="images/icons/star-solid-full.png" alt="icon-star">
             </li>
-
             <li>
                 <a href="#latest-articles">LATEST ARTICLES</a>
                 <img src="images/icons/star-solid-full.png" alt="icon-star">
             </li>
-
+            
             <li>
                 <a href="#authors">AUTHORS</a>
                 <img src="images/icons/star-solid-full.png" alt="icon-star">
             </li>
-
             <li>
                 <a href="#community">COMMUNITY</a>
             </li>
         </ul>
-</div>
+        </div>
         <button class="btn-sup" type="button">SUBSCRIBE NOW</button>
-
-</div>
+        <a href="#menu"><i class="fa-solid fa-bars"></i></a>
+    </div>
 
     <div id="home">
         <div class="container">
@@ -77,7 +86,8 @@
                         <div class="pragraph">
                             <p>Raw, unfiltered content about tech, design, and <br> culture. No sugar-coating, just pure truth that <br> hits different.</p>
                         </div>
-                        <button class="btn-start">
+                        <div class="home-btns">
+                            <button class="btn-start">
                             <img src="images/icons/rocket-solid-full.png" alt="icon-rocket">
                             START READING
                         </button>
@@ -85,6 +95,8 @@
                             <img src="images/icons/play-solid-full.png" alt="icon-play">
                             WATCH INTRO
                         </button>
+                        </div>
+                        
                         </div>
 
                         <div class="hero-img">
@@ -338,7 +350,7 @@
                     <div class="items">
                     <div class="cont-left">
                         <div class="inner-one">
-                        <h2>BECOME PART OF SOMETHING BIGGER</h2>
+                        <h3>BECOME PART OF SOMETHING BIGGER</h3>
 
                         <div class="pragraph">
                             <p>Join thousands of designers, developers, and digital rebels <br> who are tired of the same old boring content. Our <br> community is where raw ideas meet bold execution and <br> real change happens.</p>
@@ -420,7 +432,8 @@
                 </div>
             </div>
             </div>
-
+            </div>
+            
             <div id="footer">
                 <div class="container">
                     <div class="content">
